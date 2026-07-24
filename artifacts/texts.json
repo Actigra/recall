@@ -1,0 +1,12 @@
+{
+  "atlas-modernization-md-3b92c9a2": {
+    "name": "atlas_modernization.md",
+    "relative_path": "atlas_modernization.md",
+    "text": "# Atlas Analytics Modernization\n\nBlend 360 delivered the Atlas Analytics Modernization for Northstar Retail in 2025.\nMaya Chen led the engagement, with Jordan Lee on the delivery team.\n\nThe team used customer journey mapping and propensity modeling. The solution used\nSnowflake and Python to consolidate campaign and transaction data.\n\nThe new decisioning workflow reduced campaign planning time from ten days to two\ndays and improved the documented conversion rate by 12 percent."
+  },
+  "harbor-forecasting-txt-ddbb6b6d": {
+    "name": "harbor_forecasting.txt",
+    "relative_path": "harbor_forecasting.txt",
+    "text": "Harbor Demand Forecasting was a 2024 consumer products engagement for Harbor Foods.\nPriya Shah led the work. The delivery team used hierarchical forecasting and\nscenario planning, implemented with Databricks and Python.\n\nThe project produced a shared weekly forecast, but the available material does not\nstate a quantified business outcome."
+  }
+}

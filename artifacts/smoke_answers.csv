@@ -1,0 +1,4 @@
+question,answer,source,is_gap
+Who led the Atlas Analytics Modernization?,Atlas Analytics Modernization: Maya Chen.,atlas_modernization.md,False
+What technology did Atlas Analytics Modernization use?,"Atlas Analytics Modernization: Snowflake, Python.","atlas_modernization.md, atlas_modernization.md",False
+Who led Harbor Demand Forecasting?,Harbor Demand Forecasting: Priya Shah.,harbor_forecasting.txt,False

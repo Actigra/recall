@@ -1,0 +1,206 @@
+[
+  {
+    "project_id": "proj_0000",
+    "name": "Atlas Analytics Modernization",
+    "aliases": [
+      "Atlas Analytics Modernization"
+    ],
+    "client": "Northstar Retail",
+    "industry": "retail",
+    "date_hints": [
+      "2025"
+    ],
+    "evidenced_by": [
+      "atlas-modernization-md-3b92c9a2"
+    ],
+    "people": [
+      {
+        "name_raw": "Maya Chen",
+        "name_normalized": "maya chen",
+        "role": "lead",
+        "confidence": "high",
+        "sources": [
+          "atlas-modernization-md-3b92c9a2"
+        ],
+        "evidence": [
+          "Maya Chen led the engagement"
+        ],
+        "verified": false
+      },
+      {
+        "name_raw": "Jordan Lee",
+        "name_normalized": "jordan lee",
+        "role": "delivery_team",
+        "confidence": "high",
+        "sources": [
+          "atlas-modernization-md-3b92c9a2"
+        ],
+        "evidence": [
+          "Jordan Lee on the delivery team"
+        ],
+        "verified": false
+      }
+    ],
+    "techniques": [
+      {
+        "name_raw": "Customer journey mapping",
+        "name_normalized": "customer journey mapping",
+        "confidence": "high",
+        "sources": [
+          "atlas-modernization-md-3b92c9a2"
+        ],
+        "evidence": [
+          "The team used customer journey mapping"
+        ],
+        "verified": false
+      },
+      {
+        "name_raw": "Propensity modeling",
+        "name_normalized": "propensity modeling",
+        "confidence": "high",
+        "sources": [
+          "atlas-modernization-md-3b92c9a2"
+        ],
+        "evidence": [
+          "and propensity modeling"
+        ],
+        "verified": false
+      }
+    ],
+    "technologies": [
+      {
+        "name_raw": "Snowflake",
+        "name_normalized": "snowflake",
+        "confidence": "high",
+        "sources": [
+          "atlas-modernization-md-3b92c9a2"
+        ],
+        "evidence": [
+          "The solution used Snowflake"
+        ],
+        "verified": false
+      },
+      {
+        "name_raw": "Python",
+        "name_normalized": "python",
+        "confidence": "high",
+        "sources": [
+          "atlas-modernization-md-3b92c9a2"
+        ],
+        "evidence": [
+          "Snowflake and Python"
+        ],
+        "verified": false
+      }
+    ],
+    "outcomes": [
+      {
+        "text": "Reduced campaign planning time from ten days to two days",
+        "metric": "10 days to 2 days",
+        "confidence": "high",
+        "sources": [
+          "atlas-modernization-md-3b92c9a2"
+        ],
+        "evidence": [
+          "reduced campaign planning time from ten days to two days"
+        ],
+        "verified": false
+      },
+      {
+        "text": "Improved conversion rate by 12 percent",
+        "metric": "12 percent",
+        "confidence": "high",
+        "sources": [
+          "atlas-modernization-md-3b92c9a2"
+        ],
+        "evidence": [
+          "improved the documented conversion rate by 12 percent"
+        ],
+        "verified": false
+      }
+    ]
+  },
+  {
+    "project_id": "proj_0001",
+    "name": "Harbor Demand Forecasting",
+    "aliases": [
+      "Harbor Demand Forecasting"
+    ],
+    "client": "Harbor Foods",
+    "industry": "consumer products",
+    "date_hints": [
+      "2024"
+    ],
+    "evidenced_by": [
+      "harbor-forecasting-txt-ddbb6b6d"
+    ],
+    "people": [
+      {
+        "name_raw": "Priya Shah",
+        "name_normalized": "priya shah",
+        "role": "lead",
+        "confidence": "high",
+        "sources": [
+          "harbor-forecasting-txt-ddbb6b6d"
+        ],
+        "evidence": [
+          "Priya Shah led the work"
+        ],
+        "verified": false
+      }
+    ],
+    "techniques": [
+      {
+        "name_raw": "Hierarchical forecasting",
+        "name_normalized": "hierarchical forecasting",
+        "confidence": "high",
+        "sources": [
+          "harbor-forecasting-txt-ddbb6b6d"
+        ],
+        "evidence": [
+          "used hierarchical forecasting"
+        ],
+        "verified": false
+      },
+      {
+        "name_raw": "Scenario planning",
+        "name_normalized": "scenario planning",
+        "confidence": "high",
+        "sources": [
+          "harbor-forecasting-txt-ddbb6b6d"
+        ],
+        "evidence": [
+          "and scenario planning"
+        ],
+        "verified": false
+      }
+    ],
+    "technologies": [
+      {
+        "name_raw": "Databricks",
+        "name_normalized": "databricks",
+        "confidence": "high",
+        "sources": [
+          "harbor-forecasting-txt-ddbb6b6d"
+        ],
+        "evidence": [
+          "implemented with Databricks"
+        ],
+        "verified": false
+      },
+      {
+        "name_raw": "Python",
+        "name_normalized": "python",
+        "confidence": "high",
+        "sources": [
+          "harbor-forecasting-txt-ddbb6b6d"
+        ],
+        "evidence": [
+          "Databricks and Python"
+        ],
+        "verified": false
+      }
+    ],
+    "outcomes": []
+  }
+]

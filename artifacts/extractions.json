@@ -1,0 +1,130 @@
+{
+  "atlas-modernization-md-3b92c9a2": {
+    "doc_type": "case_study",
+    "doc_summary": "Northstar Retail modernized analytics decisioning with Snowflake and Python, reducing campaign planning time and improving conversion.",
+    "projects": [
+      {
+        "name_raw": "Atlas Analytics Modernization",
+        "name_normalized": "atlas analytics modernization",
+        "client_raw": "Northstar Retail",
+        "client_normalized": "northstar retail",
+        "industry": "retail",
+        "one_line": "Analytics decisioning modernization",
+        "date_hint": "2025",
+        "people": [
+          {
+            "name_raw": "Maya Chen",
+            "name_normalized": "maya chen",
+            "role": "lead",
+            "evidence_snippet": "Maya Chen led the engagement",
+            "confidence": "high"
+          },
+          {
+            "name_raw": "Jordan Lee",
+            "name_normalized": "jordan lee",
+            "role": "delivery_team",
+            "evidence_snippet": "Jordan Lee on the delivery team",
+            "confidence": "high"
+          }
+        ],
+        "techniques": [
+          {
+            "name_raw": "Customer journey mapping",
+            "name_normalized": "customer journey mapping",
+            "evidence_snippet": "The team used customer journey mapping",
+            "confidence": "high"
+          },
+          {
+            "name_raw": "Propensity modeling",
+            "name_normalized": "propensity modeling",
+            "evidence_snippet": "and propensity modeling",
+            "confidence": "high"
+          }
+        ],
+        "technologies": [
+          {
+            "name_raw": "Snowflake",
+            "name_normalized": "snowflake",
+            "evidence_snippet": "The solution used Snowflake",
+            "confidence": "high"
+          },
+          {
+            "name_raw": "Python",
+            "name_normalized": "python",
+            "evidence_snippet": "Snowflake and Python",
+            "confidence": "high"
+          }
+        ],
+        "outcomes": [
+          {
+            "text": "Reduced campaign planning time from ten days to two days",
+            "metric": "10 days to 2 days",
+            "evidence_snippet": "reduced campaign planning time from ten days to two days",
+            "confidence": "high"
+          },
+          {
+            "text": "Improved conversion rate by 12 percent",
+            "metric": "12 percent",
+            "evidence_snippet": "improved the documented conversion rate by 12 percent",
+            "confidence": "high"
+          }
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  "harbor-forecasting-txt-ddbb6b6d": {
+    "doc_type": "case_study",
+    "doc_summary": "Harbor Foods created a shared weekly demand forecast with Databricks and Python.",
+    "projects": [
+      {
+        "name_raw": "Harbor Demand Forecasting",
+        "name_normalized": "harbor demand forecasting",
+        "client_raw": "Harbor Foods",
+        "client_normalized": "harbor foods",
+        "industry": "consumer products",
+        "one_line": "Shared weekly demand forecasting",
+        "date_hint": "2024",
+        "people": [
+          {
+            "name_raw": "Priya Shah",
+            "name_normalized": "priya shah",
+            "role": "lead",
+            "evidence_snippet": "Priya Shah led the work",
+            "confidence": "high"
+          }
+        ],
+        "techniques": [
+          {
+            "name_raw": "Hierarchical forecasting",
+            "name_normalized": "hierarchical forecasting",
+            "evidence_snippet": "used hierarchical forecasting",
+            "confidence": "high"
+          },
+          {
+            "name_raw": "Scenario planning",
+            "name_normalized": "scenario planning",
+            "evidence_snippet": "and scenario planning",
+            "confidence": "high"
+          }
+        ],
+        "technologies": [
+          {
+            "name_raw": "Databricks",
+            "name_normalized": "databricks",
+            "evidence_snippet": "implemented with Databricks",
+            "confidence": "high"
+          },
+          {
+            "name_raw": "Python",
+            "name_normalized": "python",
+            "evidence_snippet": "Databricks and Python",
+            "confidence": "high"
+          }
+        ],
+        "outcomes": [],
+        "confidence": "high"
+      }
+    ]
+  }
+}

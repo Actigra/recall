@@ -1,0 +1,7 @@
+Harbor Demand Forecasting was a 2024 consumer products engagement for Harbor Foods.
+Priya Shah led the work. The delivery team used hierarchical forecasting and
+scenario planning, implemented with Databricks and Python.
+
+The project produced a shared weekly forecast, but the available material does not
+state a quantified business outcome.
+
